@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zworld</string>
+    <string name="map">World map. Tap next to your border to attack.</string>
+    <string name="hint">Tap land next to your border to attack · pick how many troops below</string>
+    <string name="won">🏆 You conquered the world!\nTap to play again</string>
+    <string name="lost">💀 Your nation has fallen\nTap to play again</string>
+</resources>
